@@ -539,7 +539,7 @@ async function refreshMintStats() {
       const paid = await c.paidMintPriceWei();
       paidEth = (Number(paid) / 1e18).toFixed(5).replace(/0+$/, "").replace(/\.$/, "") + " ETH";
     } catch (_) {}
-    if (elPH) elPH.textContent = freeOpen ? "free" : paidEth;
+    if (elPH) elPH.textContent = freeOpen ? "FREE" : paidEth;
     const qtyEl = document.getElementById("qty");
     if (qtyEl) {
       if (eligible) {
@@ -553,13 +553,13 @@ async function refreshMintStats() {
     }
     const note = document.getElementById("mintNote");
     if (note) {
-      if (eligible) note.textContent = "Free mint · 1 per new wallet";
+      if (eligible) note.textContent = "FREE MINT · 1 per new wallet · gas only";
       else if (freeOpen) note.textContent = `Already claimed free · more at ${paidEth}`;
       else note.textContent = `${paidEth} each`;
     }
     const mintBtn = document.getElementById("btnMint");
     if (mintBtn && !mintBtn.disabled) {
-      mintBtn.textContent = eligible ? "Mint free" : "Mint";
+      mintBtn.textContent = eligible ? "Free Mint" : "Mint";
     }
   } catch {
     /* ignore */

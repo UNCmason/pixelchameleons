@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=24" />
+  <link rel="stylesheet" href="styles.css?v=25" />
 </head>
 <body>
   <div class="bg-layers" aria-hidden="true">
@@ -23,7 +23,7 @@
   <header class="nav">
     <a class="logo" href="#top">CAMO<span>BITS</span></a>
     <nav class="nav-links">
-      <a href="#mint">Mint</a>
+      <a href="#mint">Free Mint</a>
       <a href="#burn">Burn</a>
       <a href="#lab">Lab</a>
       <a id="openseaNav" href="#" target="_blank" rel="noopener">OpenSea</a>
@@ -36,19 +36,20 @@
 
   <main id="top" class="page">
     <section class="hero">
-      <p class="hero-tag">An experimental banner experience on Robinhood Chain</p>
+      <p class="hero-tag">Robinhood Chain · free mint live</p>
       <h1><span class="accent">Living Banners</span></h1>
+      <p class="hero-free-badge" aria-label="Free mint">FREE MINT · 1 per wallet</p>
       <div class="hero-banner-frame">
         <img id="heroBanner" alt="" width="1500" height="500" />
       </div>
       <div class="hero-cta">
-        <a class="btn primary" href="#mint">Mint</a>
+        <a class="btn primary" href="#mint">Free Mint</a>
         <a class="btn ghost" href="#lab">Lab</a>
         <a class="btn ghost" id="openseaHero" href="#" target="_blank" rel="noopener">OpenSea</a>
       </div>
       <ul class="stat-strip">
         <li><strong id="statMintedHero">—</strong><span>minted</span></li>
-        <li><strong id="statPriceHero">—</strong><span>price</span></li>
+        <li><strong id="statPriceHero">FREE</strong><span>mint</span></li>
         <li><strong>1500×500</strong><span>header</span></li>
       </ul>
     </section>
@@ -83,8 +84,9 @@
     </section>
 
     <section class="section mint-sec" id="mint">
-      <div class="section-head"><h2>Mint</h2></div>
+      <div class="section-head"><h2>Free Mint</h2></div>
       <div class="mint-card">
+        <p class="free-mint-banner">FREE MINT · 1 CamoBit per new wallet</p>
         <div class="wallet-row">
           <button type="button" class="wallet-status" id="btnConnect">
             <span class="dot" id="mintDot"></span>
@@ -95,9 +97,9 @@
         <p class="mint-line"><span id="statMinted">—</span> minted</p>
         <div class="mint-actions">
           <label class="qty-lab">Qty <input id="qty" type="number" min="1" max="99" value="1" inputmode="numeric" /></label>
-          <button type="button" class="btn primary" id="btnMint" disabled>Mint</button>
+          <button type="button" class="btn primary" id="btnMint" disabled>Free Mint</button>
         </div>
-        <p class="mint-note" id="mintNote">Free mint · 1 per new wallet</p>
+        <p class="mint-note" id="mintNote">Free · 1 per new wallet · gas only</p>
         <p class="mint-msg" id="mintMsg"></p>
       </div>
     </section>
@@ -133,6 +135,6 @@
     </footer>
   </main>
 
-  <script src="app.js?v=24"></script>
+  <script src="app.js?v=25"></script>
 </body>
 </html>
