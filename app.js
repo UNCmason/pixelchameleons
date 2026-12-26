@@ -26,7 +26,7 @@ const ABI = [
   "function rewardToken() view returns (address)",
   "function burnedCount() view returns (uint256)",
 ];
-const FREE_CAP_FALLBACK = 888;
+const FREE_CAP_FALLBACK = 4444;
 const TREASURY = "0x76B2c9Dfd8DCe539A6e009c0B5283c44e2D45421";
 let burnLive = false;
 
@@ -539,7 +539,7 @@ async function refreshMintStats() {
       const paid = await c.paidMintPriceWei();
       paidEth = (Number(paid) / 1e18).toFixed(5).replace(/0+$/, "").replace(/\.$/, "") + " ETH";
     } catch (_) {}
-    if (elPH) elPH.textContent = freeOpen ? "1 free" : paidEth;
+    if (elPH) elPH.textContent = freeOpen ? "free" : paidEth;
     const qtyEl = document.getElementById("qty");
     if (qtyEl) {
       if (eligible) {
@@ -553,8 +553,8 @@ async function refreshMintStats() {
     }
     const note = document.getElementById("mintNote");
     if (note) {
-      if (eligible) note.textContent = `1 free · then ${paidEth} each`;
-      else if (freeOpen) note.textContent = `More · ${paidEth} each`;
+      if (eligible) note.textContent = "Free mint · 1 per new wallet";
+      else if (freeOpen) note.textContent = `Already claimed free · more at ${paidEth}`;
       else note.textContent = `${paidEth} each`;
     }
     const mintBtn = document.getElementById("btnMint");
